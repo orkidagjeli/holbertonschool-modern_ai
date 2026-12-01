@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
+"""Train a tree-based classifier using Scikit-learn."""
+
 
 def train_tree(clf, X, y):
-    """
-    Trains a tree-based classifier.
-    """
+    """Train the classifier using the input features and target labels."""
     clf.fit(X, y)
