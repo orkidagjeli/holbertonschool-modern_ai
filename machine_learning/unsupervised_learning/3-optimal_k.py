@@ -1,4 +1,7 @@
 #!/usr/bin/env python3
+"""
+Module for finding the optimal number of clusters using K-Means.
+"""
 
 from sklearn import metrics
 
